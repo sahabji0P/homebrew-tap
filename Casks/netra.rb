@@ -1,6 +1,6 @@
 cask "netra" do
-  version "2.0.1"
-  sha256 "70480bc020a6f12a0f5483871ef9dfac53119ec7ed016b0f7b92c68aa3fed384"
+  version "2.0.2"
+  sha256 "710eb6522233bd128f7e2f36b80e69baada7c1a2c78fe2b2f70da20fea089abb"
 
   url "https://github.com/sahabji0P/netra/releases/download/v#{version}/Netra-#{version}.zip"
   name "Netra"
