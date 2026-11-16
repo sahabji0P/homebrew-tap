@@ -1,6 +1,6 @@
 cask "netra" do
-  version "1.4.0"
-  sha256 "104d0c8a81fe860e2096c6668449d3fec412217aa22142efcd379708211e20cd"
+  version "2.0.0"
+  sha256 "e816a45a8d0dfffedc200685c4a536f7ef15bcf2f0d16dff85021851b3719aee"
 
   url "https://github.com/sahabji0P/netra/releases/download/v#{version}/Netra-#{version}.zip"
   name "Netra"
@@ -12,7 +12,10 @@ cask "netra" do
 
   app "Netra.app"
 
-  uninstall quit: "com.sahabji0P.netra"
+  uninstall quit: [
+    "com.sahabji0P.netra",
+    "com.sahabji0P.netra.dashboard",
+  ]
 
   zap trash: [
     "~/Library/Application Support/Netra",
